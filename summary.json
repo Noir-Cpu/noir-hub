@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:44:25.827Z",
+  "generated_at": "2026-12-21T09:47:16.078Z",
   "interval_minutes": 10,
   "first_probe": "2026-10-06T14:29:32.973Z",
   "sites": [
@@ -8,43 +8,43 @@
       "name": "HUB (this site)",
       "url": "https://noir-hub.noir-cpu.workers.dev/",
       "last": {
-        "t": "2026-12-21T02:44:25.325Z",
+        "t": "2026-12-21T09:47:15.697Z",
         "ok": true,
         "status": 200,
-        "ms": 173
+        "ms": 164
       },
       "windows": {
         "24h": {
-          "since": "2026-12-20T05:44:22.272Z",
+          "since": "2026-12-20T11:14:50.868Z",
           "full": true,
           "probes": 6,
           "ok": 6,
           "availability": 1,
-          "expected": 127,
+          "expected": 136,
           "gaps": 5,
-          "longest_gap_min": 330,
-          "p50_ms": 180,
+          "longest_gap_min": 423,
+          "p50_ms": 173,
           "p95_ms": 214
         },
         "7d": {
           "since": "2026-12-14T09:59:33.207Z",
           "full": true,
-          "probes": 27,
-          "ok": 27,
+          "probes": 28,
+          "ok": 28,
           "availability": 1,
-          "expected": 965,
-          "gaps": 26,
+          "expected": 1007,
+          "gaps": 27,
           "longest_gap_min": 1294,
-          "p50_ms": 193,
+          "p50_ms": 187,
           "p95_ms": 344
         },
         "30d": {
-          "since": "2026-11-21T07:11:59.389Z",
+          "since": "2026-11-21T15:27:38.452Z",
           "full": true,
           "probes": 82,
           "ok": 82,
           "availability": 1,
-          "expected": 4294,
+          "expected": 4286,
           "gaps": 81,
           "longest_gap_min": 1574,
           "p50_ms": 209,
@@ -57,43 +57,43 @@
       "name": "INFORMANT",
       "url": "https://noir-informant.noir-cpu.workers.dev/",
       "last": {
-        "t": "2026-12-21T02:44:25.378Z",
+        "t": "2026-12-21T09:47:15.733Z",
         "ok": true,
         "status": 200,
-        "ms": 128
+        "ms": 210
       },
       "windows": {
         "24h": {
-          "since": "2026-12-20T05:44:22.306Z",
+          "since": "2026-12-20T11:14:50.956Z",
           "full": true,
           "probes": 6,
           "ok": 6,
           "availability": 1,
-          "expected": 127,
+          "expected": 136,
           "gaps": 5,
-          "longest_gap_min": 330,
+          "longest_gap_min": 423,
           "p50_ms": 146,
-          "p95_ms": 314
+          "p95_ms": 210
         },
         "7d": {
           "since": "2026-12-14T09:59:33.259Z",
           "full": true,
-          "probes": 27,
-          "ok": 27,
+          "probes": 28,
+          "ok": 28,
           "availability": 1,
-          "expected": 965,
-          "gaps": 26,
+          "expected": 1007,
+          "gaps": 27,
           "longest_gap_min": 1294,
           "p50_ms": 186,
           "p95_ms": 314
         },
         "30d": {
-          "since": "2026-11-21T07:11:59.433Z",
+          "since": "2026-11-21T15:27:38.489Z",
           "full": true,
           "probes": 82,
           "ok": 82,
           "availability": 1,
-          "expected": 4294,
+          "expected": 4286,
           "gaps": 81,
           "longest_gap_min": 1574,
           "p50_ms": 194,
@@ -106,43 +106,43 @@
       "name": "WIRETAP",
       "url": "https://noir-wiretap.noir-cpu.workers.dev/",
       "last": {
-        "t": "2026-12-21T02:44:25.379Z",
+        "t": "2026-12-21T09:47:15.734Z",
         "ok": true,
         "status": 200,
-        "ms": 135
+        "ms": 255
       },
       "windows": {
         "24h": {
-          "since": "2026-12-20T05:44:22.308Z",
+          "since": "2026-12-20T11:14:50.957Z",
           "full": true,
           "probes": 6,
           "ok": 6,
           "availability": 1,
-          "expected": 127,
+          "expected": 136,
           "gaps": 5,
-          "longest_gap_min": 330,
+          "longest_gap_min": 423,
           "p50_ms": 171,
-          "p95_ms": 240
+          "p95_ms": 255
         },
         "7d": {
           "since": "2026-12-14T09:59:33.260Z",
           "full": true,
-          "probes": 27,
-          "ok": 27,
+          "probes": 28,
+          "ok": 28,
           "availability": 1,
-          "expected": 965,
-          "gaps": 26,
+          "expected": 1007,
+          "gaps": 27,
           "longest_gap_min": 1294,
           "p50_ms": 202,
           "p95_ms": 416
         },
         "30d": {
-          "since": "2026-11-21T07:11:59.434Z",
+          "since": "2026-11-21T15:27:38.490Z",
           "full": true,
           "probes": 82,
           "ok": 82,
           "availability": 1,
-          "expected": 4294,
+          "expected": 4286,
           "gaps": 81,
           "longest_gap_min": 1574,
           "p50_ms": 210,
@@ -155,43 +155,43 @@
       "name": "WITNESS API",
       "url": "https://noir-witness.noir-cpu.workers.dev/api/health",
       "last": {
-        "t": "2026-12-21T02:44:25.380Z",
+        "t": "2026-12-21T09:47:15.735Z",
         "ok": true,
         "status": 200,
-        "ms": 349
+        "ms": 341
       },
       "windows": {
         "24h": {
-          "since": "2026-12-20T05:44:22.308Z",
+          "since": "2026-12-20T11:14:50.957Z",
           "full": true,
           "probes": 6,
           "ok": 6,
           "availability": 1,
-          "expected": 127,
+          "expected": 136,
           "gaps": 5,
-          "longest_gap_min": 330,
-          "p50_ms": 349,
+          "longest_gap_min": 423,
+          "p50_ms": 342,
           "p95_ms": 696
         },
         "7d": {
           "since": "2026-12-14T09:59:33.261Z",
           "full": true,
-          "probes": 27,
-          "ok": 27,
+          "probes": 28,
+          "ok": 28,
           "availability": 1,
-          "expected": 965,
-          "gaps": 26,
+          "expected": 1007,
+          "gaps": 27,
           "longest_gap_min": 1294,
-          "p50_ms": 448,
+          "p50_ms": 433,
           "p95_ms": 613
         },
         "30d": {
-          "since": "2026-11-21T07:11:59.435Z",
+          "since": "2026-11-21T15:27:38.491Z",
           "full": true,
           "probes": 82,
           "ok": 82,
           "availability": 1,
-          "expected": 4294,
+          "expected": 4286,
           "gaps": 81,
           "longest_gap_min": 1574,
           "p50_ms": 453,
@@ -204,46 +204,46 @@
       "name": "DISPATCH API",
       "url": "https://noir-dispatch-api.noir-cpu.workers.dev/api/health",
       "last": {
-        "t": "2026-12-21T02:44:25.381Z",
+        "t": "2026-12-21T09:47:15.736Z",
         "ok": true,
         "status": 200,
-        "ms": 445
+        "ms": 300
       },
       "windows": {
         "24h": {
-          "since": "2026-12-20T05:44:22.309Z",
+          "since": "2026-12-20T11:14:50.958Z",
           "full": true,
           "probes": 6,
           "ok": 6,
           "availability": 1,
-          "expected": 127,
+          "expected": 136,
           "gaps": 5,
-          "longest_gap_min": 330,
-          "p50_ms": 402,
+          "longest_gap_min": 423,
+          "p50_ms": 376,
           "p95_ms": 480
         },
         "7d": {
           "since": "2026-12-14T09:59:33.262Z",
           "full": true,
-          "probes": 27,
-          "ok": 27,
+          "probes": 28,
+          "ok": 28,
           "availability": 1,
-          "expected": 965,
-          "gaps": 26,
+          "expected": 1007,
+          "gaps": 27,
           "longest_gap_min": 1294,
-          "p50_ms": 370,
+          "p50_ms": 361,
           "p95_ms": 480
         },
         "30d": {
-          "since": "2026-11-21T07:11:59.436Z",
+          "since": "2026-11-21T15:27:38.492Z",
           "full": true,
           "probes": 82,
           "ok": 82,
           "availability": 1,
-          "expected": 4294,
+          "expected": 4286,
           "gaps": 81,
           "longest_gap_min": 1574,
-          "p50_ms": 376,
+          "p50_ms": 375,
           "p95_ms": 667
         }
       }
