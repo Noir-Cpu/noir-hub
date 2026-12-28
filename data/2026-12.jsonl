@@ -408,3 +408,8 @@
 {"t":"2026-12-28T12:15:37.015Z","site":"wiretap","ok":true,"status":200,"ms":253}
 {"t":"2026-12-28T12:15:37.016Z","site":"witness","ok":true,"status":200,"ms":449}
 {"t":"2026-12-28T12:15:37.016Z","site":"dispatch","ok":true,"status":200,"ms":270}
+{"t":"2026-12-28T22:44:45.647Z","site":"hub","ok":true,"status":200,"ms":171}
+{"t":"2026-12-28T22:44:45.695Z","site":"informant","ok":true,"status":200,"ms":147}
+{"t":"2026-12-28T22:44:45.697Z","site":"wiretap","ok":true,"status":200,"ms":148}
+{"t":"2026-12-28T22:44:45.698Z","site":"witness","ok":true,"status":200,"ms":393}
+{"t":"2026-12-28T22:44:45.700Z","site":"dispatch","ok":true,"status":200,"ms":356}
